@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vanEnk2003",
+    "author": "S. J. van Enk",
+    "title": "On entanglement capabilities in infinite dimensions or multi-dimensional entangled coherent states",
+    "url": "https://arxiv.org/abs/quant-ph/0302086",
+    "role": "This derives the ideal Kerr and beam-splitter source of a multidimensional coherent superposition. Its bright-state entanglement is the zero-jitter baseline. We account for hidden fractional-revival jitter in the mixed state."
+  },
+  {
+    "id": "DevetakWinter2003",
+    "author": "Igor Devetak and Andreas Winter",
+    "title": "Distillation of secret key and entanglement from quantum states",
+    "url": "https://arxiv.org/abs/quant-ph/0306078",
+    "role": "Section III, Theorem 10 supplies the hashing inequality. It applies after the two parties have extracted finite local label registers and binned the classical orientation. No infinite-dimensional interchange of rates is needed."
+  },
+  {
+    "id": "Watrous2018",
+    "title": "The Theory of Quantum Information",
+    "author": "John Watrous",
+    "year": 2018,
+    "chapter": 6,
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf"
+  },
+  {
+    "title": "Kerr-Phase-Query-Thresholds",
+    "url": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds",
+    "role": "asks for calibration of a common unknown Kerr phase using designed probes. Independent errors here are averaged inside each resource state."
+  },
+  {
+    "title": "Bosonic-Loss-Timing-Correction",
+    "url": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction",
+    "role": "stores a logical qubit at fixed total photon number and conditions on a single loss. The jitter here is present without loss and the target is a distillation rate."
+  }
+]
