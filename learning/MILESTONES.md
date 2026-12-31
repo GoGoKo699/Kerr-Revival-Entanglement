@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · Which scale actually destroys usable entanglement?** Combine the alias entropy and the fixed-state overlap in all three brightness regimes.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [one more branch in a kerr revival](../science/ternary-revivals.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) (Cambridge, 2018) for entropy, relative entropy and the cost of compressing a distribution. Split the Kerr phase into local and crossing terms. Use the Poisson residue of one output to find the entropy of the other. Compare your calculation with the [finite check](../verification/check_ternary_revivals.py).

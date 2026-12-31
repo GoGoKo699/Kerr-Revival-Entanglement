@@ -8,6 +8,10 @@ With two branches, mean photon number N and Gaussian pulse width 1/(2N), the lim
 
 Take the many-copy distillation rate first, then the bright limit at fixed q. Jitter is independent from shot to shot. The model includes a common phase convention and a balanced splitter without photon loss.
 
+## [One more branch in a Kerr revival](science/ternary-revivals.md)
+
+For a hidden phase with independent fair ternary digits 0 and 2, raising the branch count from 3ʳ to 3ʳ + 1 gains r/2 + O(1) distillable ebits per shot at mean photon number q⁴. The [joint analysis](science/ternary-revivals.md) connects this model with [Bosonic-Phase-Noise-Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity).
+
 ## Read and check
 
 Start with [the physical model and theorem](science/model.md) or go directly to [the proof](science/result.md). The [source comparison](references/README.md) identifies the inherited tools. For a guided route, use [the learning bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md).
